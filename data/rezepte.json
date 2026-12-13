@@ -1,5 +1,5 @@
 {
- "_info": "Aufbau-Profil (zweite Person). Mengen pro Portion in der Basiseinheit der Zutat (g bzw. ml; Eier, Wraps, Gewürzgurken, Limette in Stück). Ein dritter Wert [zutat, menge, anzahl] heißt: nur für so viele Portionen (Freitags-Box mit gegartem Hähnchen aus der Packung, weil Sonntag gegartes Fleisch nur bis Donnerstag hält). Makros werden von make.py aus zutaten.json berechnet. Quelle: Second Brain, Ernährungsplan Aufbau-Rotation, neu gebaut 2026-12-13: 4-Wochen-Rotation aus Gerichten, die ihr schmecken, alles in eine 1-l-Glasdose (IKEA 365+).",
+ "_info": "Aufbau-Profil (zweite Person). Mengen pro Portion in der Basiseinheit der Zutat (g bzw. ml; Eier, Wraps, Gewürzgurken, Limette in Stück). Ein dritter Wert [zutat, menge, anzahl] heißt: nur für so viele Portionen (Freitags-Box mit gegartem Hähnchen aus der Packung, weil Sonntag gegartes Fleisch nur bis Donnerstag hält). Makros werden von make.py aus zutaten.json berechnet. Quelle: Second Brain, Ernährungsplan Aufbau-Rotation, neu gebaut 2026-12-13: 3-Wochen-Rotation aus Gerichten, die ihr schmecken, alles in eine 1-l-Glasdose (IKEA 365+).",
  "ui": {
   "app_name": "Prep Box",
   "storage": "mpa.",
@@ -10,9 +10,9 @@
   "when_abend": "Mo–Fr, abends frisch",
   "frei_salat": "Mittag (5 Boxen)",
   "frei_text": "Mittag und Abendessen selbst kombinieren",
-  "einkauf_note": "Alles für Mo–Fr wird am Samstag gekauft. Kein Tiefkühler: Würstchen, Frikadellen, Maultaschen und die Abendessen-Zutaten halten ungeöffnet bis Freitag.",
+  "einkauf_note": "Alles für Mo–Fr wird am Samstag gekauft. Kein Tiefkühler: Würstchen und die Abendessen-Zutaten halten ungeöffnet bis Freitag.",
   "frisch_titel": "Boxen sicher und frisch halten",
-  "frei_prep": "Sonntag: Mittags-Boxen für Mo–Fr in IKEA-365+-Glasdosen (1 l) vorbereiten. Wurst, Frikadellen und Maultaschen erst morgens aus der Packung dazu.",
+  "frei_prep": "Sonntag: Mittags-Boxen für Mo–Fr in IKEA-365+-Glasdosen (1 l) vorbereiten. Würstchen erst morgens aus der Packung dazu.",
   "tiefkuehl": false
  },
  "ziele": {
@@ -28,8 +28,8 @@
  "salat_regeln": [
   "Jede Mittags-Box passt in eine IKEA-365+-Glasdose (1 l, rechteckig). Es gibt keine Extra-Döschen: alles kommt in eine Dose, darum sind die Zutaten dicht gepackt.",
   "Nudeln, Kartoffeln und alles Gekochte nach dem Kochen flach ausbreiten, abkühlen lassen und innerhalb von 2 Stunden in den Kühlschrank.",
-  "Würstchen, Frikadellen und Maultaschen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box. Angebrochene Packungen innerhalb von 2 Tagen aufbrauchen.",
-  "Hähnchen steht aktuell nicht im Plan."
+  "Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.",
+  "Hähnchen steht aktuell nicht im Plan. Käse nur Gouda oder Mozzarella."
  ],
  "rezepte": [
   {
@@ -128,96 +128,6 @@
     "kcal": 970,
     "protein": 46,
     "fett": 58
-   }
-  },
-  {
-   "id": "mittag-burger",
-   "name": "Burger-Bowl mit Frikadellen und Kartoffelspalten",
-   "kurz": "Burger-Bowl",
-   "typ": "salat",
-   "portionen": 5,
-   "zutaten": [
-    [
-     "kartoffeln",
-     350
-    ],
-    [
-     "oel",
-     10
-    ],
-    [
-     "frikadellen",
-     220
-    ],
-    [
-     "gouda",
-     50
-    ],
-    [
-     "mayo",
-     30
-    ],
-    [
-     "ketchup",
-     20
-    ],
-    [
-     "gewuerze",
-     0
-    ]
-   ],
-   "hinweis": "Ohne Gurke. Kartoffelspalten mit Öl, Salz und Paprikapulver 30 min bei 220 °C backen. Burgersoße aus Mayo und Ketchup. Frikadellen (220 g, 2 Stück) bleiben bis morgens vakuumiert und kommen kalt in die Box, Gouda-Scheiben und Soße obendrauf. Angebrochene Packung innerhalb von 2 Tagen aufbrauchen.",
-   "makros": {
-    "kcal": 1220,
-    "protein": 51,
-    "fett": 79
-   }
-  },
-  {
-   "id": "mittag-maultaschen",
-   "name": "Maultaschen-Salat mit Kartoffeln und Gewürzgurken",
-   "kurz": "Maultaschen",
-   "typ": "salat",
-   "portionen": 5,
-   "zutaten": [
-    [
-     "maultaschen",
-     450
-    ],
-    [
-     "kartoffeln",
-     250
-    ],
-    [
-     "gewuerzgurken",
-     3
-    ],
-    [
-     "oel",
-     15
-    ],
-    [
-     "essig",
-     0
-    ],
-    [
-     "senf",
-     0
-    ],
-    [
-     "bruehe",
-     0
-    ],
-    [
-     "gewuerze",
-     0
-    ]
-   ],
-   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann in Streifen schneiden. Dazu gekochte Kartoffelscheiben, Gewürzgurken und ein Dressing aus Brühe, Essig, Öl und Senf. Alles in eine 1-l-Dose.",
-   "makros": {
-    "kcal": 1200,
-    "protein": 42,
-    "fett": 56
    }
   },
   {
@@ -320,49 +230,6 @@
     "protein": 82,
     "fett": 72
    }
-  },
-  {
-   "id": "abend-kartoffelpfanne",
-   "name": "Kartoffel-Käse-Pfanne mit Schinken",
-   "kurz": "Kartoffelpfanne",
-   "typ": "abend",
-   "portionen": 5,
-   "zutaten": [
-    [
-     "kartoffeln",
-     450
-    ],
-    [
-     "kochschinken",
-     200
-    ],
-    [
-     "kochsahne",
-     100
-    ],
-    [
-     "gouda",
-     80
-    ],
-    [
-     "roestzwiebeln",
-     20
-    ],
-    [
-     "oel",
-     10
-    ],
-    [
-     "gewuerze",
-     0
-    ]
-   ],
-   "hinweis": "Ca. 20 min, nichts zum Backen, kein Ei. Kartoffeln in 1,5-cm-Würfel schneiden und in Salzwasser 8–10 min kochen, abgießen. In der Pfanne mit wenig Öl den Schinken anbraten, die Kartoffeln dazu und kurz mitbraten. Sahne dazugeben, geriebenen Gouda unterrühren, bis er schmilzt. Röstzwiebeln drüber.",
-   "makros": {
-    "kcal": 1230,
-    "protein": 71,
-    "fett": 63
-   }
   }
  ],
  "rotation": [
@@ -392,26 +259,13 @@
   },
   {
    "woche": 3,
-   "salat": "mittag-burger",
+   "salat": "mittag-pesto",
    "abend": "abend-kidney",
-   "prep_minuten": 35,
-   "prep": [
-    "1,75 kg Kartoffeln in Spalten schneiden, mit 50 g Öl, Salz und Paprikapulver 30 min bei 220 °C backen, flach abkühlen lassen.",
-    "Burgersoße aus 150 g Mayo und 100 g Ketchup anrühren.",
-    "Kartoffelspalten auf 5 Glasdosen (IKEA 365+, 1 l) verteilen. Gouda-Scheiben (je 50 g) und Soße obendrauf.",
-    "Frikadellen bleiben vakuumiert im Kühlschrank, jeden Morgen 220 g (2 Stück) in die Dose."
-   ]
-  },
-  {
-   "woche": 4,
-   "salat": "mittag-maultaschen",
-   "abend": "abend-kartoffelpfanne",
    "prep_minuten": 30,
    "prep": [
-    "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
-    "Dressing: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, Salz, Pfeffer. Über die Kartoffeln geben.",
-    "Gewürzgurken in Scheiben, zu den Kartoffeln mischen, auf 5 Glasdosen verteilen (je ca. 250 g).",
-    "Maultaschen bleiben ungeöffnet im Kühlschrank, jeden Morgen 450 g in Streifen schneiden und dazu."
+    "750 g Fusilli bissfest kochen, abgießen und warm mit dem Pesto mischen.",
+    "Gouda würfeln, Cocktailtomaten halbieren, getrocknete Tomaten schneiden, Mozzarella abtropfen, Pinienkerne ohne Öl rösten.",
+    "Alles mischen und dicht in 5 Glasdosen (IKEA 365+, 1 l) packen."
    ]
   }
  ]

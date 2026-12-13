@@ -24,25 +24,25 @@ def einkauf(rs):
 z = R["ziele"]; L = []; A = L.append
 A(f"""---
 tags: [ernaehrung, mealprep, aufbau, bereich/fitness, typ/plan]
-dauer: 4 Wochen, rotierend
+dauer: 3 Wochen, rotierend
 kcal_tag: {z['kcal_min']}-{z['kcal_max']}
 protein_tag: {z['protein_tag']}+
 app: https://haakonbessert-boop.github.io/vorfahrt/
 aktualisiert: 2026-12-13
 ---
 
-# 4-Wochen-Plan Aufbau: Mittags-Box und schnelles Abendessen
+# 3-Wochen-Plan Aufbau: Mittags-Box und schnelles Abendessen
 
-**Prinzip:** Das Grundgerüst ist jeden Tag gleich, das Essen wechselt jede Woche. Innerhalb einer Woche gibt es mittags dieselbe Box und abends dasselbe Abendessen, damit eine Koch-Session pro Woche reicht. Woche 5 fängt wieder bei Woche 1 an. Der Plan besteht nur aus Gerichten, die ihr schmecken.
+**Prinzip:** Das Grundgerüst ist jeden Tag gleich, das Essen wechselt jede Woche. Innerhalb einer Woche gibt es mittags dieselbe Box und abends dasselbe Abendessen, damit eine Koch-Session pro Woche reicht. Woche 4 fängt wieder bei Woche 1 an. Der Plan besteht nur aus Gerichten, die ihr schmecken.
 
 **Zwei Mahlzeiten, kein Frühstück, kein Snack.** Alle Kalorien und das ganze Protein kommen aus Mittag und Abendessen. Darum sind beide Portionen bewusst groß, mittags die Hauptmahlzeit.
 
 **Ihre Regeln (Stand 13.12.):**
-- Hähnchen steht aktuell nicht im Plan. Stattdessen Schinken, Jagdwurst, Würstchen, Frikadellen, Maultaschen, Ei und viel Käse.
-- Nicht nur Nudeln: mittags Nudeln (W1), Kartoffeln (W2, W3, W4), abends Tortellini, Spätzle, Kidney mit Käse und Kartoffelpfanne.
+- Hähnchen steht aktuell nicht im Plan. Stattdessen Schinken, Jagdwurst, Würstchen und Käse (nur Gouda oder Mozzarella).
+- Nicht nur Nudeln: mittags Nudeln (W1, vorläufig auch W3) und Kartoffeln (W2), abends Tortellini, Spätzle und Kidney mit Käse. **Der Mittag in Woche 3 ist noch offen**, dort steht vorläufig der Pesto-Pasta-Salat.
 - Alle Mittags-Boxen passen in **eine IKEA-365+-Glasdose (1 l, rechteckig)**. Es gibt keine Extra-Döschen.
-- Lieblinge: Tortellini-Pfanne (All-Time-Favorite), Pesto-Pasta-Salat, Kartoffelsalat, Kidneybohnen mit Käse (pur, abends), Käsespätzle (abends). Neu: Burger-Bowl (ohne Gurke), Maultaschen-Salat, Kartoffel-Käse-Pfanne.
-- Was ihr nicht geschmeckt hat und rausfliegt: Nudelsalat, Pizza, Chicken-Caesar, Carbonara, Mac and Cheese.
+- Lieblinge: Tortellini-Pfanne (All-Time-Favorite), Pesto-Pasta-Salat, Kartoffelsalat, Kidneybohnen mit Käse (pur, abends), Käsespätzle (abends).
+- Was ihr nicht geschmeckt hat und rausfliegt: Nudelsalat, Pizza, Chicken-Caesar, Carbonara, Mac and Cheese, Burger-Bowl, Maultaschen-Salat.
 - Mag sie nicht: Paprika (als Gemüse, Paprikapulver ist ok), Fisch, Reis, Brot, Bulgur, Brokkoli, Spinat, Erbsen, Curry, Teriyaki, Erdnuss, Shakshuka, Halloumi aus der Pfanne, Magerquark. Gnocchi gerade nicht, Feta nur sparsam.
 
 Die App **Prep Box** zeigt dieselben Daten mit Einkaufsliste zum Abhaken: https://haakonbessert-boop.github.io/vorfahrt/
@@ -55,7 +55,7 @@ Die App **Prep Box** zeigt dieselben Daten mit Einkaufsliste zum Abhaken: https:
 - **Wochenende:** nicht Teil des Plans.
 
 **Kein Tiefkühler.** Darum gilt:
-- Würstchen, Frikadellen und Maultaschen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box. Angebrochene Packungen innerhalb von 2 Tagen aufbrauchen.
+- Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.
 - Rohes Fleisch hält ohne Tiefkühler nur 1–2 Tage. Die Abendessen nutzen darum nur Zutaten, die ungeöffnet bis Freitag halten: Kochschinken, Jagdwurst, Käse, Eier, Kühlregal-Teig und -Teigwaren, Dosen.
 
 ## Der Tag (Mo–Fr)
@@ -109,7 +109,7 @@ A("""## Vorrat (einmal kaufen, hält mehrere Wochen)
 ## Checkliste
 - [ ] Samstag: Einkauf nach der Liste der Woche
 - [ ] Sonntag: 5 Glasdosen (1 l) fertig
-- [ ] Morgens: Würstchen (Woche 2), Frikadellen (Woche 3) oder Maultaschen (Woche 4) aus der Packung in die Dose
+- [ ] Morgens in Woche 2: Würstchen aus der Packung in die Dose
 - [ ] Nach 2 Wochen: Gewichtsdurchschnitt prüfen und Werte mit der Tracking-App abgleichen
 
 Siehe auch: [[Meal-Prep-App]]
