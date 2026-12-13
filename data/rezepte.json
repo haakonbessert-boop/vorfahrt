@@ -88,7 +88,7 @@
    "zutaten": [
     [
      "kartoffeln",
-     450
+     350
     ],
     [
      "eier",
@@ -133,8 +133,8 @@
    ],
    "hinweis": "Schwäbisch mit Essig und Öl, hält dadurch besser als mit Mayo. Kartoffeln mit Schale kochen, pellen, warm in Scheiben schneiden. Dressing: heiße Brühe, Essig, Öl, Senf, fein gewürfelte Zwiebel, Salz, Pfeffer. Über die warmen Kartoffeln gießen, 30 min ziehen lassen. Gewürzgurken und Eier dazu. Die Würstchen (ca. 120 g, 2–3 Stück) bleiben in der Packung und kommen morgens in Scheiben obendrauf, alles in einer 1-l-Dose.",
    "makros": {
-    "kcal": 1060,
-    "protein": 48,
+    "kcal": 990,
+    "protein": 46,
     "fett": 58
    }
   },
@@ -147,7 +147,7 @@
    "zutaten": [
     [
      "kartoffeln",
-     450
+     350
     ],
     [
      "oel",
@@ -155,7 +155,7 @@
     ],
     [
      "frikadellen",
-     200
+     220
     ],
     [
      "gouda",
@@ -174,11 +174,11 @@
      0
     ]
    ],
-   "hinweis": "Ohne Gurke. Kartoffelspalten mit Öl, Salz und Paprikapulver 30 min bei 220 °C backen. Burgersoße aus Mayo und Ketchup. Frikadellen (200 g, 2 Stück) bleiben bis morgens vakuumiert und kommen kalt in die Box, Gouda-Scheiben und Soße obendrauf. Angebrochene Packung innerhalb von 2 Tagen aufbrauchen.",
+   "hinweis": "Ohne Gurke. Kartoffelspalten mit Öl, Salz und Paprikapulver 30 min bei 220 °C backen. Burgersoße aus Mayo und Ketchup. Frikadellen (220 g, 2 Stück) bleiben bis morgens vakuumiert und kommen kalt in die Box, Gouda-Scheiben und Soße obendrauf. Angebrochene Packung innerhalb von 2 Tagen aufbrauchen.",
    "makros": {
-    "kcal": 1250,
-    "protein": 50,
-    "fett": 75
+    "kcal": 1220,
+    "protein": 51,
+    "fett": 79
    }
   },
   {
@@ -280,11 +280,11 @@
     ],
     [
      "jagdwurst",
-     150
+     170
     ],
     [
      "emmentaler",
-     70
+     80
     ],
     [
      "sahne",
@@ -301,9 +301,9 @@
    ],
    "hinweis": "Jagdwurst würfeln und in der Pfanne anbraten, Spätzle dazu und mitbraten. Sahne dazu, Käse unterheben und schmelzen lassen. Röstzwiebeln drüber.",
    "makros": {
-    "kcal": 1380,
-    "protein": 62,
-    "fett": 73
+    "kcal": 1470,
+    "protein": 67,
+    "fett": 80
    }
   },
   {
@@ -395,7 +395,7 @@
    "abend": "abend-kaesespaetzle",
    "prep_minuten": 40,
    "prep": [
-    "2,25 kg Kartoffeln mit Schale ca. 20–25 min kochen. Parallel 15 Eier hart kochen.",
+    "1,75 kg Kartoffeln mit Schale ca. 20–25 min kochen. Parallel 15 Eier hart kochen.",
     "Dressing: 300 ml heiße Brühe, 5 EL Essig, 75 g Öl, 2 TL Senf, 2 fein gewürfelte Zwiebeln, Salz, Pfeffer.",
     "Kartoffeln pellen, warm in Scheiben schneiden, Dressing drüber, 30 min ziehen lassen.",
     "Gewürzgurken würfeln, Frühlingszwiebeln in Ringe, unterheben. Auf 5 Glasdosen verteilen, je 3 Eier dazu.",
@@ -408,10 +408,10 @@
    "abend": "abend-kidney",
    "prep_minuten": 35,
    "prep": [
-    "2,25 kg Kartoffeln in Spalten schneiden, mit 50 g Öl, Salz und Paprikapulver 30 min bei 220 °C backen, flach abkühlen lassen.",
+    "1,75 kg Kartoffeln in Spalten schneiden, mit 50 g Öl, Salz und Paprikapulver 30 min bei 220 °C backen, flach abkühlen lassen.",
     "Burgersoße aus 150 g Mayo und 100 g Ketchup anrühren.",
     "Kartoffelspalten auf 5 Glasdosen (IKEA 365+, 1 l) verteilen. Gouda-Scheiben (je 50 g) und Soße obendrauf.",
-    "Frikadellen bleiben vakuumiert im Kühlschrank, jeden Morgen 200 g (2 Stück) in die Dose."
+    "Frikadellen bleiben vakuumiert im Kühlschrank, jeden Morgen 220 g (2 Stück) in die Dose."
    ]
   },
   {
