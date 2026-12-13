@@ -10,9 +10,9 @@
   "when_abend": "Mo–Fr, abends frisch",
   "frei_salat": "Mittag (5 Boxen)",
   "frei_text": "Mittag und Abendessen selbst kombinieren",
-  "einkauf_note": "Alles für Mo–Fr wird am Samstag gekauft. Kein Tiefkühler: Würstchen und die Abendessen-Zutaten halten ungeöffnet bis Freitag.",
+  "einkauf_note": "Alles für Mo–Fr wird am Samstag gekauft. Kein Tiefkühler: Würstchen, Maultaschen und die Abendessen-Zutaten halten ungeöffnet bis Freitag.",
   "frisch_titel": "Boxen sicher und frisch halten",
-  "frei_prep": "Sonntag: Mittags-Boxen für Mo–Fr in IKEA-365+-Glasdosen (1 l) vorbereiten. Würstchen erst morgens aus der Packung dazu.",
+  "frei_prep": "Sonntag: Mittags-Boxen für Mo–Fr in IKEA-365+-Glasdosen (1 l) vorbereiten. Würstchen und Maultaschen erst morgens aus der Packung dazu.",
   "tiefkuehl": false
  },
  "ziele": {
@@ -28,7 +28,7 @@
  "salat_regeln": [
   "Jede Mittags-Box passt in eine IKEA-365+-Glasdose (1 l, rechteckig). Es gibt keine Extra-Döschen: alles kommt in eine Dose, darum sind die Zutaten dicht gepackt.",
   "Nudeln, Kartoffeln und alles Gekochte nach dem Kochen flach ausbreiten, abkühlen lassen und innerhalb von 2 Stunden in den Kühlschrank.",
-  "Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.",
+  "Würstchen und Maultaschen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.",
   "Hähnchen steht aktuell nicht im Plan. Käse nur Gouda oder Mozzarella."
  ],
  "rezepte": [
@@ -166,6 +166,53 @@
    }
   },
   {
+   "id": "mittag-maultaschen",
+   "name": "Maultaschen-Salat mit Kartoffeln und Gewürzgurken",
+   "kurz": "Maultaschen",
+   "typ": "salat",
+   "portionen": 5,
+   "zutaten": [
+    [
+     "maultaschen",
+     480
+    ],
+    [
+     "kartoffeln",
+     250
+    ],
+    [
+     "gewuerzgurken",
+     3
+    ],
+    [
+     "oel",
+     15
+    ],
+    [
+     "essig",
+     0
+    ],
+    [
+     "senf",
+     0
+    ],
+    [
+     "bruehe",
+     0
+    ],
+    [
+     "gewuerze",
+     0
+    ]
+   ],
+   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann in Streifen schneiden. Dazu gekochte Kartoffelscheiben, Gewürzgurken und ein Dressing aus Brühe, Essig, Öl und Senf. Alles in eine 1-l-Dose.",
+   "makros": {
+    "kcal": 1250,
+    "protein": 44,
+    "fett": 58
+   }
+  },
+  {
    "id": "abend-kaesespaetzle",
    "name": "Käsespätzle mit Jagdwurst",
    "kurz": "Käsespätzle",
@@ -259,13 +306,14 @@
   },
   {
    "woche": 3,
-   "salat": "mittag-pesto",
+   "salat": "mittag-maultaschen",
    "abend": "abend-kidney",
    "prep_minuten": 30,
    "prep": [
-    "750 g Fusilli bissfest kochen, abgießen und warm mit dem Pesto mischen.",
-    "Gouda würfeln, Cocktailtomaten halbieren, getrocknete Tomaten schneiden, Mozzarella abtropfen, Pinienkerne ohne Öl rösten.",
-    "Alles mischen und dicht in 5 Glasdosen (IKEA 365+, 1 l) packen."
+    "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
+    "Dressing: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, Salz, Pfeffer. Über die Kartoffeln geben.",
+    "Gewürzgurken in Scheiben, zu den Kartoffeln mischen, auf 5 Glasdosen verteilen (je ca. 250 g).",
+    "Maultaschen bleiben ungeöffnet im Kühlschrank, jeden Morgen 480 g in Streifen schneiden und dazu."
    ]
   }
  ]

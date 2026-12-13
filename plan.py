@@ -38,11 +38,11 @@ aktualisiert: 2026-12-13
 **Zwei Mahlzeiten, kein Frühstück, kein Snack.** Alle Kalorien und das ganze Protein kommen aus Mittag und Abendessen. Darum sind beide Portionen bewusst groß, mittags die Hauptmahlzeit.
 
 **Ihre Regeln (Stand 13.12.):**
-- Hähnchen steht aktuell nicht im Plan. Stattdessen Schinken, Jagdwurst, Würstchen und Käse (nur Gouda oder Mozzarella).
-- Nicht nur Nudeln: mittags Nudeln (W1, vorläufig auch W3) und Kartoffeln (W2), abends Tortellini, Spätzle und Kidney mit Käse. **Der Mittag in Woche 3 ist noch offen**, dort steht vorläufig der Pesto-Pasta-Salat.
+- Hähnchen steht aktuell nicht im Plan. Stattdessen Schinken, Jagdwurst, Würstchen, Maultaschen und Käse (nur Gouda oder Mozzarella).
+- Nicht nur Nudeln: mittags Nudeln (W1), Kartoffeln (W2) und Maultaschen (W3), abends Tortellini, Spätzle und Kidney mit Käse.
 - Alle Mittags-Boxen passen in **eine IKEA-365+-Glasdose (1 l, rechteckig)**. Es gibt keine Extra-Döschen.
 - Lieblinge: Tortellini-Pfanne (All-Time-Favorite), Pesto-Pasta-Salat, Kartoffelsalat, Kidneybohnen mit Käse (pur, abends), Käsespätzle (abends).
-- Was ihr nicht geschmeckt hat und rausfliegt: Nudelsalat, Pizza, Chicken-Caesar, Carbonara, Mac and Cheese, Burger-Bowl, Maultaschen-Salat.
+- Was ihr nicht geschmeckt hat und rausfliegt: Nudelsalat, Pizza, Chicken-Caesar, Carbonara, Mac and Cheese, Burger-Bowl.
 - Mag sie nicht: Paprika (als Gemüse, Paprikapulver ist ok), Fisch, Reis, Brot, Bulgur, Brokkoli, Spinat, Erbsen, Curry, Teriyaki, Erdnuss, Shakshuka, Halloumi aus der Pfanne, Magerquark. Gnocchi gerade nicht, Feta nur sparsam.
 
 Die App **Prep Box** zeigt dieselben Daten mit Einkaufsliste zum Abhaken: https://haakonbessert-boop.github.io/vorfahrt/
@@ -55,7 +55,7 @@ Die App **Prep Box** zeigt dieselben Daten mit Einkaufsliste zum Abhaken: https:
 - **Wochenende:** nicht Teil des Plans.
 
 **Kein Tiefkühler.** Darum gilt:
-- Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.
+- Würstchen und Maultaschen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.
 - Rohes Fleisch hält ohne Tiefkühler nur 1–2 Tage. Die Abendessen nutzen darum nur Zutaten, die ungeöffnet bis Freitag halten: Kochschinken, Jagdwurst, Käse, Eier, Kühlregal-Teig und -Teigwaren, Dosen.
 
 ## Der Tag (Mo–Fr)
@@ -109,7 +109,7 @@ A("""## Vorrat (einmal kaufen, hält mehrere Wochen)
 ## Checkliste
 - [ ] Samstag: Einkauf nach der Liste der Woche
 - [ ] Sonntag: 5 Glasdosen (1 l) fertig
-- [ ] Morgens in Woche 2: Würstchen aus der Packung in die Dose
+- [ ] Morgens: Würstchen (Woche 2) oder Maultaschen (Woche 3) aus der Packung in die Dose
 - [ ] Nach 2 Wochen: Gewichtsdurchschnitt prüfen und Werte mit der Tracking-App abgleichen
 
 Siehe auch: [[Meal-Prep-App]]
