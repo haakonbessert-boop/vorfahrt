@@ -1,5 +1,5 @@
 {
- "_info": "Aufbau-Profil (zweite Person). Mengen pro Portion in der Basiseinheit der Zutat (g bzw. ml; Eier, Wraps, Gewürzgurken, Limette in Stück). Ein dritter Wert [zutat, menge, anzahl] heißt: nur für so viele Portionen (Freitags-Box mit gegartem Hähnchen aus der Packung, weil Sonntag gegartes Fleisch nur bis Donnerstag hält). Makros werden von make.py aus zutaten.json berechnet. Quelle: Second Brain, Ernährungsplan Aufbau-Rotation, neu gebaut 2026-12-13: 3-Wochen-Rotation nur aus Gerichten, die ihr schmecken (Pesto-Pasta-Salat, Kartoffelsalat, Kidney+Käse, Tortellini, Käsespätzle), dazu Mac and Cheese zum Testen.",
+ "_info": "Aufbau-Profil (zweite Person). Mengen pro Portion in der Basiseinheit der Zutat (g bzw. ml; Eier, Wraps, Gewürzgurken, Limette in Stück). Ein dritter Wert [zutat, menge, anzahl] heißt: nur für so viele Portionen (Freitags-Box mit gegartem Hähnchen aus der Packung, weil Sonntag gegartes Fleisch nur bis Donnerstag hält). Makros werden von make.py aus zutaten.json berechnet. Quelle: Second Brain, Ernährungsplan Aufbau-Rotation, neu gebaut 2026-12-13: 4-Wochen-Rotation aus Gerichten, die ihr schmecken, alles in eine 1-l-Glasdose (IKEA 365+).",
  "ui": {
   "app_name": "Prep Box",
   "storage": "mpa.",
@@ -10,9 +10,9 @@
   "when_abend": "Mo–Fr, abends frisch",
   "frei_salat": "Mittag (5 Boxen)",
   "frei_text": "Mittag und Abendessen selbst kombinieren",
-  "einkauf_note": "Alles für Mo–Fr wird am Samstag gekauft. Kein Tiefkühler: rohes Fleisch nur für die Boxen, die am Sonntag gekocht werden. Schinken, Würstchen und Abendessen-Zutaten halten ungeöffnet bis Freitag.",
+  "einkauf_note": "Alles für Mo–Fr wird am Samstag gekauft. Kein Tiefkühler: Würstchen, Frikadellen, Maultaschen und die Abendessen-Zutaten halten ungeöffnet bis Freitag.",
   "frisch_titel": "Boxen sicher und frisch halten",
-  "frei_prep": "Sonntag: Mittags-Boxen für Mo–Fr vorbereiten. Fleisch, das nicht am Sonntag gegart wird (Schinken, Würstchen), erst morgens aus der Packung dazu.",
+  "frei_prep": "Sonntag: Mittags-Boxen für Mo–Fr in IKEA-365+-Glasdosen (1 l) vorbereiten. Wurst, Frikadellen und Maultaschen erst morgens aus der Packung dazu.",
   "tiefkuehl": false
  },
  "ziele": {
@@ -26,15 +26,15 @@
   "prep": "Sonntag"
  },
  "salat_regeln": [
-  "Nudeln, Kartoffeln und Hähnchen nach dem Kochen flach ausbreiten, abkühlen lassen und innerhalb von 2 Stunden in den Kühlschrank.",
-  "Hähnchen gibt es höchstens jede zweite Woche (nur Woche 1, nur mittags). Am Sonntag gebratenes Hähnchen hält bis Donnerstag, die Freitags-Box bekommt gegarte Hähnchenstreifen aus der Vakuumpackung.",
-  "Schinken und Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.",
-  "Knuspriges (Speck) und Dressings in ein Extra-Döschen, erst beim Essen dazu."
+  "Jede Mittags-Box passt in eine IKEA-365+-Glasdose (1 l, rechteckig). Es gibt keine Extra-Döschen: alles kommt in eine Dose, darum sind die Zutaten dicht gepackt.",
+  "Nudeln, Kartoffeln und alles Gekochte nach dem Kochen flach ausbreiten, abkühlen lassen und innerhalb von 2 Stunden in den Kühlschrank.",
+  "Würstchen, Frikadellen und Maultaschen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box. Angebrochene Packungen innerhalb von 2 Tagen aufbrauchen.",
+  "Hähnchen steht aktuell nicht im Plan."
  ],
  "rezepte": [
   {
    "id": "mittag-pesto",
-   "name": "Pesto-Pasta-Salat mit Hähnchen und Mozzarella",
+   "name": "Pesto-Pasta-Salat mit Mozzarella und Gouda",
    "kurz": "Pesto-Pasta",
    "typ": "salat",
    "portionen": 5,
@@ -44,26 +44,16 @@
      150
     ],
     [
-     "haehnchen",
-     200,
-     4
-    ],
-    [
-     "haehnchen_gegart",
-     150,
-     1
-    ],
-    [
-     "oel",
-     5
-    ],
-    [
      "pesto",
      60
     ],
     [
      "mozzarella_mini",
      60
+    ],
+    [
+     "gouda",
+     80
     ],
     [
      "getr_tomaten",
@@ -82,11 +72,11 @@
      0
     ]
    ],
-   "hinweis": "Nudeln kochen, mit Pesto mischen, solange sie warm sind. Hähnchen braten, in Streifen. Tomaten halbieren, getrocknete Tomaten schneiden, Pinienkerne ohne Öl rösten.",
+   "hinweis": "Ohne Hähnchen, dafür mit Gouda in Würfeln. Kurze Nudeln (Fusilli, Penne) bissfest kochen und warm mit dem Pesto mischen. Gouda würfeln, Tomaten halbieren, getrocknete Tomaten schneiden, Pinienkerne ohne Öl rösten. Alles dicht in eine 1-l-Glasdose packen.",
    "makros": {
-    "kcal": 1350,
-    "protein": 82,
-    "fett": 60
+    "kcal": 1390,
+    "protein": 55,
+    "fett": 75
    }
   },
   {
@@ -98,7 +88,7 @@
    "zutaten": [
     [
      "kartoffeln",
-     550
+     450
     ],
     [
      "eier",
@@ -106,7 +96,7 @@
     ],
     [
      "wiener",
-     200
+     120
     ],
     [
      "gewuerzgurken",
@@ -141,55 +131,110 @@
      0
     ]
    ],
-   "hinweis": "Schwäbisch mit Essig und Öl, hält dadurch besser als mit Mayo. Kartoffeln mit Schale kochen, pellen, warm in Scheiben schneiden. Dressing: heiße Brühe, Essig, Öl, Senf, fein gewürfelte Zwiebel, Salz, Pfeffer. Über die warmen Kartoffeln gießen, 30 min ziehen lassen. Gewürzgurken und Eier dazu. Würstchen kalt dazu oder in Scheiben drüber.",
+   "hinweis": "Schwäbisch mit Essig und Öl, hält dadurch besser als mit Mayo. Kartoffeln mit Schale kochen, pellen, warm in Scheiben schneiden. Dressing: heiße Brühe, Essig, Öl, Senf, fein gewürfelte Zwiebel, Salz, Pfeffer. Über die warmen Kartoffeln gießen, 30 min ziehen lassen. Gewürzgurken und Eier dazu. Die Würstchen (ca. 120 g, 2–3 Stück) bleiben in der Packung und kommen morgens in Scheiben obendrauf, alles in einer 1-l-Dose.",
    "makros": {
-    "kcal": 1340,
-    "protein": 61,
-    "fett": 76
+    "kcal": 1060,
+    "protein": 48,
+    "fett": 58
    }
   },
   {
-   "id": "mittag-kidney",
-   "name": "Kidney-Käse-Box mit Mais und Tortilla-Chips",
-   "kurz": "Kidney-Käse",
+   "id": "mittag-burger",
+   "name": "Burger-Bowl mit Frikadellen und Kartoffelspalten",
+   "kurz": "Burger-Bowl",
    "typ": "salat",
    "portionen": 5,
    "zutaten": [
     [
-     "kidneybohnen",
-     250
+     "kartoffeln",
+     450
+    ],
+    [
+     "oel",
+     10
+    ],
+    [
+     "frikadellen",
+     200
     ],
     [
      "gouda",
-     120
+     50
     ],
     [
-     "mais",
-     140
+     "mayo",
+     30
     ],
     [
-     "tortilla_chips",
-     75
-    ],
-    [
-     "salsa",
-     60
+     "ketchup",
+     20
     ],
     [
      "gewuerze",
      0
     ]
    ],
-   "hinweis": "Kidneybohnen und Käse, so wie sie es mag. Jeden Morgen 1 Dose Kidneybohnen öffnen, abspülen, in die Box. Gouda-Würfel (Sonntag geschnitten) und Mais dazu, eine offene Mais-Dose hält im Kühlschrank 2 Tage. Chips und Salsa in ein Extra-Döschen, damit die Chips knusprig bleiben. Ohne Chips und Salsa fehlen ca. 390 kcal.",
+   "hinweis": "Ohne Gurke. Kartoffelspalten mit Öl, Salz und Paprikapulver 30 min bei 220 °C backen. Burgersoße aus Mayo und Ketchup. Frikadellen (200 g, 2 Stück) bleiben bis morgens vakuumiert und kommen kalt in die Box, Gouda-Scheiben und Soße obendrauf. Angebrochene Packung innerhalb von 2 Tagen aufbrauchen.",
    "makros": {
-    "kcal": 1200,
-    "protein": 58,
-    "fett": 55
+    "kcal": 1250,
+    "protein": 50,
+    "fett": 75
+   }
+  },
+  {
+   "id": "mittag-maultaschen",
+   "name": "Maultaschen-Salat mit Kartoffeln und Gewürzgurken",
+   "kurz": "Maultaschen",
+   "typ": "salat",
+   "portionen": 5,
+   "zutaten": [
+    [
+     "maultaschen",
+     450
+    ],
+    [
+     "kartoffeln",
+     250
+    ],
+    [
+     "zwiebel",
+     30
+    ],
+    [
+     "gewuerzgurken",
+     3
+    ],
+    [
+     "oel",
+     15
+    ],
+    [
+     "essig",
+     0
+    ],
+    [
+     "senf",
+     0
+    ],
+    [
+     "bruehe",
+     0
+    ],
+    [
+     "gewuerze",
+     0
+    ]
+   ],
+   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann in Streifen schneiden. Dazu gekochte Kartoffelscheiben, Zwiebelringe, Gewürzgurken und ein Dressing aus Brühe, Essig, Öl und Senf. Alles in eine 1-l-Dose.",
+   "makros": {
+    "kcal": 1210,
+    "protein": 42,
+    "fett": 56
    }
   },
   {
    "id": "abend-tortellini",
-   "name": "Tortellini-Pfanne mit Schinken und Tomaten",
+   "name": "Tortellini-Pfanne mit Schinken",
    "kurz": "Tortellini",
    "typ": "abend",
    "portionen": 5,
@@ -200,10 +245,6 @@
     ],
     [
      "kochschinken",
-     150
-    ],
-    [
-     "cocktailtomaten",
      150
     ],
     [
@@ -219,16 +260,16 @@
      0
     ]
    ],
-   "hinweis": "Schinken anbraten, Tomaten halbieren und kurz mitbraten. Sahne und einen Schuss Wasser dazu, Tortellini direkt darin 4–5 min garen. Parmesan drüber.",
+   "hinweis": "Ohne Tomaten. Schinken kurz anbraten. Sahne und einen Schuss Wasser dazu, Tortellini direkt darin 4–5 min garen. Parmesan drüber.",
    "makros": {
-    "kcal": 1120,
-    "protein": 65,
+    "kcal": 1090,
+    "protein": 64,
     "fett": 42
    }
   },
   {
    "id": "abend-kaesespaetzle",
-   "name": "Käsespätzle mit Schinken",
+   "name": "Käsespätzle mit Jagdwurst",
    "kurz": "Käsespätzle",
    "typ": "abend",
    "portionen": 5,
@@ -238,12 +279,12 @@
      350
     ],
     [
-     "kochschinken",
+     "jagdwurst",
      150
     ],
     [
      "emmentaler",
-     60
+     70
     ],
     [
      "sahne",
@@ -258,17 +299,44 @@
      0
     ]
    ],
-   "hinweis": "Spätzle und Schinken in der Pfanne anbraten, Sahne dazu, Käse unterheben und schmelzen lassen. Röstzwiebeln drüber.",
+   "hinweis": "Jagdwurst würfeln und in der Pfanne anbraten, Spätzle dazu und mitbraten. Sahne dazu, Käse unterheben und schmelzen lassen. Röstzwiebeln drüber.",
    "makros": {
-    "kcal": 1150,
-    "protein": 68,
-    "fett": 46
+    "kcal": 1380,
+    "protein": 62,
+    "fett": 73
    }
   },
   {
-   "id": "abend-maccheese",
-   "name": "Mac and Cheese mit Schinken",
-   "kurz": "Mac and Cheese",
+   "id": "abend-kidney",
+   "name": "Kidneybohnen mit Käse",
+   "kurz": "Kidney-Käse",
+   "typ": "abend",
+   "portionen": 5,
+   "zutaten": [
+    [
+     "kidneybohnen",
+     255
+    ],
+    [
+     "gouda",
+     250
+    ],
+    [
+     "gewuerze",
+     0
+    ]
+   ],
+   "hinweis": "Genau eine Dose (400 g Dose, ca. 255 g abgetropft). Bohnen abspülen, Gouda in Würfel schneiden, beides in einer Schüssel mischen, mit Salz und Pfeffer. Mehr braucht sie nicht. Wer es wärmer mag, kann alles 1 Minute in die Mikrowelle stellen, bis der Käse weich wird.",
+   "makros": {
+    "kcal": 1180,
+    "protein": 82,
+    "fett": 72
+   }
+  },
+  {
+   "id": "abend-schinkennudeln",
+   "name": "Schinken-Sahne-Nudeln mit Gouda",
+   "kurz": "Schinken-Nudeln",
    "typ": "abend",
    "portionen": 5,
    "zutaten": [
@@ -281,22 +349,22 @@
      150
     ],
     [
-     "cheddar",
-     70
+     "kochsahne",
+     100
     ],
     [
-     "kochsahne",
-     80
+     "gouda",
+     70
     ],
     [
      "gewuerze",
      0
     ]
    ],
-   "hinweis": "Neu, erst testen. Ein Topf, ca. 15 min: Nudeln (Makkaroni oder Hörnchen) kochen, abgießen. Im selben Topf Schinken kurz anbraten, Kochsahne und einen Schuss Nudelwasser dazu, Cheddar einrühren, bis er geschmolzen ist. Nudeln untermischen, mit Pfeffer und Paprikapulver abschmecken.",
+   "hinweis": "Ein Topf, ca. 15 min: Nudeln kochen und abgießen. Im selben Topf Schinken anbraten, Kochsahne und einen Schuss Nudelwasser dazu, geriebenen Gouda einrühren, bis er geschmolzen ist. Nudeln untermischen, mit Pfeffer abschmecken.",
    "makros": {
     "kcal": 1220,
-    "protein": 70,
+    "protein": 71,
     "fett": 43
    }
   }
@@ -305,38 +373,49 @@
   {
    "woche": 1,
    "salat": "mittag-pesto",
-   "abend": "abend-kaesespaetzle",
-   "prep_minuten": 40,
+   "abend": "abend-tortellini",
+   "prep_minuten": 30,
    "prep": [
     "750 g Fusilli bissfest kochen, abgießen und warm mit dem Pesto mischen.",
-    "800 g Hähnchen braten, in Streifen schneiden, flach abkühlen lassen.",
-    "Pinienkerne ohne Öl rösten, Cocktailtomaten halbieren, getrocknete Tomaten schneiden, Mozzarella abtropfen.",
-    "Auf 5 Boxen verteilen. Hähnchen nur in 4 Boxen (Mo–Do).",
-    "Freitagmorgen: gegarte Hähnchenstreifen aus der Packung in die letzte Box."
+    "Gouda würfeln, Cocktailtomaten halbieren, getrocknete Tomaten schneiden, Mozzarella abtropfen, Pinienkerne ohne Öl rösten.",
+    "Alles mischen und dicht in 5 Glasdosen (IKEA 365+, 1 l) packen."
    ]
   },
   {
    "woche": 2,
    "salat": "mittag-kartoffelsalat",
-   "abend": "abend-tortellini",
-   "prep_minuten": 50,
+   "abend": "abend-kaesespaetzle",
+   "prep_minuten": 40,
    "prep": [
-    "2,75 kg Kartoffeln mit Schale ca. 20–25 min kochen. Parallel 15 Eier hart kochen.",
+    "2,25 kg Kartoffeln mit Schale ca. 20–25 min kochen. Parallel 15 Eier hart kochen.",
     "Dressing: 300 ml heiße Brühe, 5 EL Essig, 75 g Öl, 2 TL Senf, 2 fein gewürfelte Zwiebeln, Salz, Pfeffer.",
     "Kartoffeln pellen, warm in Scheiben schneiden, Dressing drüber, 30 min ziehen lassen.",
-    "Gewürzgurken würfeln, Frühlingszwiebeln in Ringe, unterheben. Abschmecken.",
-    "Auf 5 Boxen verteilen, je 3 Eier dazu. Würstchen bleiben in der Packung, jeden Morgen 4 Stück mitnehmen."
+    "Gewürzgurken würfeln, Frühlingszwiebeln in Ringe, unterheben. Auf 5 Glasdosen verteilen, je 3 Eier dazu.",
+    "Würstchen bleiben in der Packung, jeden Morgen ca. 120 g in Scheiben in die Dose."
    ]
   },
   {
    "woche": 3,
-   "salat": "mittag-kidney",
-   "abend": "abend-maccheese",
-   "prep_minuten": 10,
+   "salat": "mittag-burger",
+   "abend": "abend-kidney",
+   "prep_minuten": 35,
    "prep": [
-    "600 g Gouda würfeln und auf 5 Döschen verteilen (je 120 g).",
-    "Chips und Salsa portionsweise in 5 kleine Döschen oder Beutel (je 75 g Chips, 60 g Salsa).",
-    "Morgens: 1 Dose Kidneybohnen öffnen und abspülen, mit Gouda und Mais in die Box. Mais-Dosen: Mo, Mi und Fr eine neue öffnen."
+    "2,25 kg Kartoffeln in Spalten schneiden, mit 50 g Öl, Salz und Paprikapulver 30 min bei 220 °C backen, flach abkühlen lassen.",
+    "Burgersoße aus 150 g Mayo und 100 g Ketchup anrühren.",
+    "Kartoffelspalten auf 5 Glasdosen (IKEA 365+, 1 l) verteilen. Gouda-Scheiben (je 50 g) und Soße obendrauf.",
+    "Frikadellen bleiben vakuumiert im Kühlschrank, jeden Morgen 200 g (2 Stück) in die Dose."
+   ]
+  },
+  {
+   "woche": 4,
+   "salat": "mittag-maultaschen",
+   "abend": "abend-schinkennudeln",
+   "prep_minuten": 30,
+   "prep": [
+    "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
+    "Dressing: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, 2 Zwiebeln in Ringe, Salz, Pfeffer. Über die Kartoffeln geben.",
+    "Gewürzgurken in Scheiben, zu den Kartoffeln mischen, auf 5 Glasdosen verteilen (je ca. 250 g).",
+    "Maultaschen bleiben ungeöffnet im Kühlschrank, jeden Morgen 450 g in Streifen schneiden und dazu."
    ]
   }
  ]
