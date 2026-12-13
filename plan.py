@@ -39,9 +39,9 @@ aktualisiert: 2026-12-13
 
 **Ihre Regeln (Stand 13.12.):**
 - Hähnchen steht aktuell nicht im Plan. Stattdessen Schinken, Jagdwurst, Würstchen, Frikadellen, Maultaschen, Ei und viel Käse.
-- Nicht nur Nudeln: mittags Nudeln (W1), Kartoffeln (W2, W3, W4), abends Tortellini, Spätzle, Kidney mit Käse und Pfannkuchen.
+- Nicht nur Nudeln: mittags Nudeln (W1), Kartoffeln (W2, W3, W4), abends Tortellini, Spätzle, Kidney mit Käse und Rührei mit Kartoffeln.
 - Alle Mittags-Boxen passen in **eine IKEA-365+-Glasdose (1 l, rechteckig)**. Es gibt keine Extra-Döschen.
-- Lieblinge: Tortellini-Pfanne (All-Time-Favorite), Pesto-Pasta-Salat, Kartoffelsalat, Kidneybohnen mit Käse (pur, abends), Käsespätzle (abends). Neu: Burger-Bowl (ohne Gurke), Maultaschen-Salat, herzhafte Pfannkuchen.
+- Lieblinge: Tortellini-Pfanne (All-Time-Favorite), Pesto-Pasta-Salat, Kartoffelsalat, Kidneybohnen mit Käse (pur, abends), Käsespätzle (abends). Neu: Burger-Bowl (ohne Gurke), Maultaschen-Salat, Rührei mit Schinken und Käse.
 - Was ihr nicht geschmeckt hat und rausfliegt: Nudelsalat, Pizza, Chicken-Caesar, Carbonara, Mac and Cheese.
 - Mag sie nicht: Paprika (als Gemüse, Paprikapulver ist ok), Fisch, Reis, Brot, Bulgur, Brokkoli, Spinat, Erbsen, Curry, Teriyaki, Erdnuss, Shakshuka, Halloumi aus der Pfanne, Magerquark. Gnocchi gerade nicht, Feta nur sparsam.
 

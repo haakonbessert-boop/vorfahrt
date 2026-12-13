@@ -334,23 +334,19 @@
    }
   },
   {
-   "id": "abend-pfannkuchen",
-   "name": "Herzhafte Pfannkuchen mit Schinken und Käse",
-   "kurz": "Pfannkuchen",
+   "id": "abend-ruehrei",
+   "name": "Rührei mit Schinken und Käse, dazu Salzkartoffeln",
+   "kurz": "Rührei",
    "typ": "abend",
    "portionen": 5,
    "zutaten": [
     [
-     "mehl",
-     90
+     "kartoffeln",
+     400
     ],
     [
      "eier",
-     3
-    ],
-    [
-     "milch",
-     200
+     4
     ],
     [
      "kochschinken",
@@ -358,7 +354,7 @@
     ],
     [
      "gouda",
-     70
+     80
     ],
     [
      "oel",
@@ -369,11 +365,11 @@
      0
     ]
    ],
-   "hinweis": "Ca. 20 min, 2 Pfannkuchen pro Abend. Mehl, Eier, Milch und eine Prise Salz glatt rühren und 5 min quellen lassen. Wenig Öl in die Pfanne, den halben Teig dünn ausbacken, mit der Hälfte des gewürfelten Schinkens und des geriebenen Goudas belegen, zusammenklappen und kurz weiterbacken, bis der Käse schmilzt. Zweiten Pfannkuchen genauso.",
+   "hinweis": "Ca. 15–20 min, nichts zum Backen. Kartoffeln in 2-cm-Würfel schneiden und in Salzwasser 10–12 min kochen. Parallel Schinken in der Pfanne mit wenig Öl anbraten, die verquirlten Eier dazugeben und stocken lassen. Geriebenen Gouda unterrühren, bis er schmilzt. Mit den Kartoffeln servieren.",
    "makros": {
     "kcal": 1180,
-    "protein": 84,
-    "fett": 59
+    "protein": 86,
+    "fett": 60
    }
   }
  ],
@@ -417,7 +413,7 @@
   {
    "woche": 4,
    "salat": "mittag-maultaschen",
-   "abend": "abend-pfannkuchen",
+   "abend": "abend-ruehrei",
    "prep_minuten": 30,
    "prep": [
     "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
