@@ -23,7 +23,7 @@ def einkauf(rs):
     return out, sorted(set(vor))
 z = R["ziele"]; L = []; A = L.append
 A(f"""---
-tags: [ernaehrung, mealprep, aufbau, typ/plan]
+tags: [ernaehrung, mealprep, aufbau, bereich/fitness, typ/plan]
 dauer: 3 Wochen, rotierend
 kcal_tag: {z['kcal_min']}-{z['kcal_max']}
 protein_tag: {z['protein_tag']}+
