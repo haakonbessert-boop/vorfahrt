@@ -104,7 +104,7 @@ for w in R["rotation"]:
     A(f"Aus dem Vorrat: {', '.join(vor)}.\n\n---\n")
 A("""## Vorrat (einmal kaufen, hält mehrere Wochen)
 - Öl, Essig, Senf, Gemüsebrühe, Salz, Pfeffer, Paprikapulver, Oregano
-- Reste, die von Woche zu Woche bleiben dürfen: Nudeln, Kartoffeln (dunkel lagern), Parmesan, Pinienkerne, Gewürzgurken, Röstzwiebeln, Eier
+- Reste, die von Woche zu Woche bleiben dürfen: Nudeln, Kartoffeln (dunkel lagern), Pinienkerne, Gewürzgurken, Röstzwiebeln, Eier
 
 ## Checkliste
 - [ ] Samstag: Einkauf nach der Liste der Woche

@@ -240,19 +240,19 @@
      100
     ],
     [
-     "parmesan",
-     15
+     "gouda",
+     20
     ],
     [
      "gewuerze",
      0
     ]
    ],
-   "hinweis": "Ohne Tomaten. Schinken kurz anbraten. Sahne und einen Schuss Wasser dazu, Tortellini direkt darin 4–5 min garen. Parmesan drüber.",
+   "hinweis": "Ohne Tomaten. Schinken kurz anbraten. Sahne und einen Schuss Wasser dazu, Tortellini direkt darin 4–5 min garen. Geriebenen Gouda drüber.",
    "makros": {
-    "kcal": 1090,
+    "kcal": 1100,
     "protein": 64,
-    "fett": 42
+    "fett": 43
    }
   },
   {
@@ -271,7 +271,7 @@
      170
     ],
     [
-     "emmentaler",
+     "gouda",
      80
     ],
     [
@@ -289,9 +289,9 @@
    ],
    "hinweis": "Jagdwurst würfeln und in der Pfanne anbraten, Spätzle dazu und mitbraten. Sahne dazu, Käse unterheben und schmelzen lassen. Röstzwiebeln drüber.",
    "makros": {
-    "kcal": 1470,
-    "protein": 67,
-    "fett": 80
+    "kcal": 1450,
+    "protein": 65,
+    "fett": 79
    }
   },
   {
