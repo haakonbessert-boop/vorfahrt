@@ -167,18 +167,14 @@
   },
   {
    "id": "mittag-maultaschen",
-   "name": "Maultaschen-Salat mit Kartoffeln und Gewürzgurken",
+   "name": "Maultaschen-Salat mit Gewürzgurken",
    "kurz": "Maultaschen",
    "typ": "salat",
    "portionen": 5,
    "zutaten": [
     [
      "maultaschen",
-     480
-    ],
-    [
-     "kartoffeln",
-     250
+     580
     ],
     [
      "gewuerzgurken",
@@ -205,11 +201,11 @@
      0
     ]
    ],
-   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann in Streifen schneiden. Dazu gekochte Kartoffelscheiben, Gewürzgurken und ein Dressing aus Brühe, Essig, Öl und Senf. Alles in eine 1-l-Dose.",
+   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann 580 g in Streifen schneiden. Dazu Gewürzgurken in Scheiben und ein Dressing aus Brühe, Essig, Öl und Senf, das schon am Sonntag fertig ist. Alles in eine 1-l-Dose.",
    "makros": {
     "kcal": 1250,
-    "protein": 44,
-    "fett": 58
+    "protein": 47,
+    "fett": 67
    }
   },
   {
@@ -308,12 +304,11 @@
    "woche": 3,
    "salat": "mittag-maultaschen",
    "abend": "abend-kidney",
-   "prep_minuten": 30,
+   "prep_minuten": 10,
    "prep": [
-    "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
-    "Dressing: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, Salz, Pfeffer. Über die Kartoffeln geben.",
-    "Gewürzgurken in Scheiben, zu den Kartoffeln mischen, auf 5 Glasdosen verteilen (je ca. 250 g).",
-    "Maultaschen bleiben ungeöffnet im Kühlschrank, jeden Morgen 480 g in Streifen schneiden und dazu."
+    "Dressing anrühren: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, Salz, Pfeffer. Abkühlen lassen und auf 5 kleine Gläser oder direkt auf die Dosen verteilen (ca. 55 ml pro Dose).",
+    "Gewürzgurken in Scheiben schneiden und auf die 5 Glasdosen (IKEA 365+, 1 l) verteilen.",
+    "Maultaschen bleiben ungeöffnet im Kühlschrank. Jeden Morgen 580 g in Streifen schneiden und in die Dose geben."
    ]
   }
  ]
