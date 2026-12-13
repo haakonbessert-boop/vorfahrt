@@ -361,7 +361,7 @@
   "abteilung": "Konserven & Trocken",
   "packung": {
    "einheit": "Dose",
-   "menge": 250
+   "menge": 255
   },
   "naehrwerte": {
    "basis": "100 g",
@@ -613,6 +613,62 @@
    "fett": 19
   }
  },
+ "jagdwurst": {
+  "name": "Jagdwurst (Aufschnitt)",
+  "abteilung": "Kühltheke",
+  "packung": {
+   "einheit": "× 200 g",
+   "menge": 200
+  },
+  "naehrwerte": {
+   "basis": "100 g",
+   "kcal": 240,
+   "protein": 13,
+   "fett": 20
+  }
+ },
+ "frikadellen": {
+  "name": "Frikadellen (vakuumiert)",
+  "abteilung": "Kühltheke",
+  "packung": {
+   "einheit": "× 400 g",
+   "menge": 400
+  },
+  "naehrwerte": {
+   "basis": "100 g",
+   "kcal": 235,
+   "protein": 14,
+   "fett": 18
+  }
+ },
+ "maultaschen": {
+  "name": "Maultaschen (Kühlregal)",
+  "abteilung": "Kühltheke",
+  "packung": {
+   "einheit": "× 300 g",
+   "menge": 300
+  },
+  "naehrwerte": {
+   "basis": "100 g",
+   "kcal": 190,
+   "protein": 8,
+   "fett": 9
+  }
+ },
+ "ketchup": {
+  "name": "Ketchup",
+  "abteilung": "Konserven & Trocken",
+  "packung": {
+   "einheit": "Flasche",
+   "menge": 500
+  },
+  "naehrwerte": {
+   "basis": "100 g",
+   "kcal": 110,
+   "protein": 1.2,
+   "fett": 0.1
+  }
+ },
  "senf": {
   "name": "Senf",
   "abteilung": "Vorrat",
@@ -630,10 +686,10 @@
  },
  "mehl": {
   "name": "Mehl",
-  "abteilung": "Vorrat",
+  "abteilung": "Konserven & Trocken",
   "packung": {
-   "einheit": "g",
-   "menge": 1
+   "einheit": "× 1 kg",
+   "menge": 1000
   },
   "naehrwerte": {
    "basis": "100 g",
@@ -641,7 +697,7 @@
    "protein": 10,
    "fett": 1
   },
-  "vorrat": true
+  "haltbar": true
  },
  "oel": {
   "name": "Öl",

@@ -182,6 +182,10 @@ const store = {
   set(k, v){ try { localStorage.setItem(UI.storage + k, JSON.stringify(v)); } catch {} }
 };
 let state = Object.assign({ wahl: 1, salat: salate[0].id, abend: abende[0].id, tab: "woche" }, store.get("state", {}));
+// Nach einem Plan-Umbau: gespeicherte Woche oder Rezepte, die es nicht mehr gibt, zurücksetzen
+if (state.wahl !== "frei" && !REZ.rotation.some(x => x.woche === state.wahl)) state.wahl = 1;
+if (!byId[state.salat]) state.salat = salate[0].id;
+if (!byId[state.abend]) state.abend = abende[0].id;
 const save = () => store.set("state", state);
 
 const fmt = n => n.toLocaleString("de-DE");
