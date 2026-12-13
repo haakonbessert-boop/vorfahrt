@@ -334,27 +334,31 @@
    }
   },
   {
-   "id": "abend-ruehrei",
-   "name": "Rührei mit Schinken und Käse, dazu Salzkartoffeln",
-   "kurz": "Rührei",
+   "id": "abend-kartoffelpfanne",
+   "name": "Kartoffel-Käse-Pfanne mit Schinken",
+   "kurz": "Kartoffelpfanne",
    "typ": "abend",
    "portionen": 5,
    "zutaten": [
     [
      "kartoffeln",
-     400
-    ],
-    [
-     "eier",
-     4
+     450
     ],
     [
      "kochschinken",
-     150
+     200
+    ],
+    [
+     "kochsahne",
+     100
     ],
     [
      "gouda",
      80
+    ],
+    [
+     "roestzwiebeln",
+     20
     ],
     [
      "oel",
@@ -365,11 +369,11 @@
      0
     ]
    ],
-   "hinweis": "Ca. 15–20 min, nichts zum Backen. Kartoffeln in 2-cm-Würfel schneiden und in Salzwasser 10–12 min kochen. Parallel Schinken in der Pfanne mit wenig Öl anbraten, die verquirlten Eier dazugeben und stocken lassen. Geriebenen Gouda unterrühren, bis er schmilzt. Mit den Kartoffeln servieren.",
+   "hinweis": "Ca. 20 min, nichts zum Backen, kein Ei. Kartoffeln in 1,5-cm-Würfel schneiden und in Salzwasser 8–10 min kochen, abgießen. In der Pfanne mit wenig Öl den Schinken anbraten, die Kartoffeln dazu und kurz mitbraten. Sahne dazugeben, geriebenen Gouda unterrühren, bis er schmilzt. Röstzwiebeln drüber.",
    "makros": {
-    "kcal": 1180,
-    "protein": 86,
-    "fett": 60
+    "kcal": 1230,
+    "protein": 71,
+    "fett": 63
    }
   }
  ],
@@ -413,7 +417,7 @@
   {
    "woche": 4,
    "salat": "mittag-maultaschen",
-   "abend": "abend-ruehrei",
+   "abend": "abend-kartoffelpfanne",
    "prep_minuten": 30,
    "prep": [
     "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
