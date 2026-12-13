@@ -103,14 +103,6 @@
      3
     ],
     [
-     "zwiebel",
-     30
-    ],
-    [
-     "fruehlingszwiebel",
-     0.2
-    ],
-    [
      "oel",
      15
     ],
@@ -131,9 +123,9 @@
      0
     ]
    ],
-   "hinweis": "Schwäbisch mit Essig und Öl, hält dadurch besser als mit Mayo. Kartoffeln mit Schale kochen, pellen, warm in Scheiben schneiden. Dressing: heiße Brühe, Essig, Öl, Senf, fein gewürfelte Zwiebel, Salz, Pfeffer. Über die warmen Kartoffeln gießen, 30 min ziehen lassen. Gewürzgurken und Eier dazu. Die Würstchen (ca. 120 g, 2–3 Stück) bleiben in der Packung und kommen morgens in Scheiben obendrauf, alles in einer 1-l-Dose.",
+   "hinweis": "Schwäbisch mit Essig und Öl, hält dadurch besser als mit Mayo. Kartoffeln mit Schale kochen, pellen, warm in Scheiben schneiden. Dressing: heiße Brühe, Essig, Öl, Senf, Salz, Pfeffer. Über die warmen Kartoffeln gießen, 30 min ziehen lassen. Gewürzgurken und Eier dazu. Die Würstchen (ca. 120 g, 2–3 Stück) bleiben in der Packung und kommen morgens in Scheiben obendrauf, alles in einer 1-l-Dose.",
    "makros": {
-    "kcal": 990,
+    "kcal": 970,
     "protein": 46,
     "fett": 58
    }
@@ -197,10 +189,6 @@
      250
     ],
     [
-     "zwiebel",
-     30
-    ],
-    [
      "gewuerzgurken",
      3
     ],
@@ -225,9 +213,9 @@
      0
     ]
    ],
-   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann in Streifen schneiden. Dazu gekochte Kartoffelscheiben, Zwiebelringe, Gewürzgurken und ein Dressing aus Brühe, Essig, Öl und Senf. Alles in eine 1-l-Dose.",
+   "hinweis": "Schwäbisch: Maultaschen aus dem Kühlregal sind vorgegart und schmecken kalt. Ungeöffnet bis morgens im Kühlschrank, dann in Streifen schneiden. Dazu gekochte Kartoffelscheiben, Gewürzgurken und ein Dressing aus Brühe, Essig, Öl und Senf. Alles in eine 1-l-Dose.",
    "makros": {
-    "kcal": 1210,
+    "kcal": 1200,
     "protein": 42,
     "fett": 56
    }
@@ -396,9 +384,9 @@
    "prep_minuten": 40,
    "prep": [
     "1,75 kg Kartoffeln mit Schale ca. 20–25 min kochen. Parallel 15 Eier hart kochen.",
-    "Dressing: 300 ml heiße Brühe, 5 EL Essig, 75 g Öl, 2 TL Senf, 2 fein gewürfelte Zwiebeln, Salz, Pfeffer.",
+    "Dressing: 300 ml heiße Brühe, 5 EL Essig, 75 g Öl, 2 TL Senf, Salz, Pfeffer.",
     "Kartoffeln pellen, warm in Scheiben schneiden, Dressing drüber, 30 min ziehen lassen.",
-    "Gewürzgurken würfeln, Frühlingszwiebeln in Ringe, unterheben. Auf 5 Glasdosen verteilen, je 3 Eier dazu.",
+    "Gewürzgurken würfeln und unterheben. Auf 5 Glasdosen verteilen, je 3 Eier dazu.",
     "Würstchen bleiben in der Packung, jeden Morgen ca. 120 g in Scheiben in die Dose."
    ]
   },
@@ -421,7 +409,7 @@
    "prep_minuten": 30,
    "prep": [
     "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",
-    "Dressing: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, 2 Zwiebeln in Ringe, Salz, Pfeffer. Über die Kartoffeln geben.",
+    "Dressing: 200 ml heiße Brühe, 4 EL Essig, 75 g Öl, 2 TL Senf, Salz, Pfeffer. Über die Kartoffeln geben.",
     "Gewürzgurken in Scheiben, zu den Kartoffeln mischen, auf 5 Glasdosen verteilen (je ca. 250 g).",
     "Maultaschen bleiben ungeöffnet im Kühlschrank, jeden Morgen 450 g in Streifen schneiden und dazu."
    ]
