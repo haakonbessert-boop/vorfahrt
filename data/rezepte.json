@@ -326,7 +326,7 @@
      0
     ]
    ],
-   "hinweis": "Genau eine Dose (400 g Dose, ca. 255 g abgetropft). Bohnen abspülen, Gouda in Würfel schneiden, beides in einer Schüssel mischen, mit Salz und Pfeffer. Mehr braucht sie nicht. Wer es wärmer mag, kann alles 1 Minute in die Mikrowelle stellen, bis der Käse weich wird.",
+   "hinweis": "Genau eine Dose (400 g Dose, ca. 255 g abgetropft). Bohnen abspülen, Gouda in Würfel schneiden, beides in einer Schüssel mischen, mit Salz und Pfeffer. Mehr braucht sie nicht.",
    "makros": {
     "kcal": 1180,
     "protein": 82,
@@ -334,38 +334,46 @@
    }
   },
   {
-   "id": "abend-schinkennudeln",
-   "name": "Schinken-Sahne-Nudeln mit Gouda",
-   "kurz": "Schinken-Nudeln",
+   "id": "abend-pfannkuchen",
+   "name": "Herzhafte Pfannkuchen mit Schinken und Käse",
+   "kurz": "Pfannkuchen",
    "typ": "abend",
    "portionen": 5,
    "zutaten": [
     [
-     "nudeln",
-     180
+     "mehl",
+     90
+    ],
+    [
+     "eier",
+     3
+    ],
+    [
+     "milch",
+     200
     ],
     [
      "kochschinken",
      150
     ],
     [
-     "kochsahne",
-     100
-    ],
-    [
      "gouda",
      70
+    ],
+    [
+     "oel",
+     10
     ],
     [
      "gewuerze",
      0
     ]
    ],
-   "hinweis": "Ein Topf, ca. 15 min: Nudeln kochen und abgießen. Im selben Topf Schinken anbraten, Kochsahne und einen Schuss Nudelwasser dazu, geriebenen Gouda einrühren, bis er geschmolzen ist. Nudeln untermischen, mit Pfeffer abschmecken.",
+   "hinweis": "Ca. 20 min, 2 Pfannkuchen pro Abend. Mehl, Eier, Milch und eine Prise Salz glatt rühren und 5 min quellen lassen. Wenig Öl in die Pfanne, den halben Teig dünn ausbacken, mit der Hälfte des gewürfelten Schinkens und des geriebenen Goudas belegen, zusammenklappen und kurz weiterbacken, bis der Käse schmilzt. Zweiten Pfannkuchen genauso.",
    "makros": {
-    "kcal": 1220,
-    "protein": 71,
-    "fett": 43
+    "kcal": 1180,
+    "protein": 84,
+    "fett": 59
    }
   }
  ],
@@ -409,7 +417,7 @@
   {
    "woche": 4,
    "salat": "mittag-maultaschen",
-   "abend": "abend-schinkennudeln",
+   "abend": "abend-pfannkuchen",
    "prep_minuten": 30,
    "prep": [
     "1,25 kg Kartoffeln mit Schale kochen, pellen und in Scheiben schneiden.",

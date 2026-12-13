@@ -686,10 +686,10 @@
  },
  "mehl": {
   "name": "Mehl",
-  "abteilung": "Vorrat",
+  "abteilung": "Konserven & Trocken",
   "packung": {
-   "einheit": "g",
-   "menge": 1
+   "einheit": "× 1 kg",
+   "menge": 1000
   },
   "naehrwerte": {
    "basis": "100 g",
@@ -697,7 +697,7 @@
    "protein": 10,
    "fett": 1
   },
-  "vorrat": true
+  "haltbar": true
  },
  "oel": {
   "name": "Öl",

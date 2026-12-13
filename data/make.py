@@ -58,7 +58,7 @@ ZUT = {
  "senf": {"name": "Senf", "abteilung": V, "vorrat": True},
  "essig": {"name": "Essig", "abteilung": V, "vorrat": True},
  "bruehe": {"name": "Gemüsebrühe", "abteilung": V, "vorrat": True},
- "mehl": Z("Mehl", V, "g", 1, 340, 10, 1, vorrat=True),
+ "mehl": Z("Mehl", T, "× 1 kg", 1000, 340, 10, 1, haltbar=True),
  "oel": Z("Öl", V, "g", 1, 900, 0, 100, vorrat=True),
  "gewuerze": {"name": "Gewürze (Salz, Pfeffer, Paprika, Oregano, Taco)", "abteilung": V, "vorrat": True},
 }
