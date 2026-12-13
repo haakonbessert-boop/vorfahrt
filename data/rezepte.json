@@ -1,5 +1,5 @@
 {
- "_info": "Aufbau-Profil (zweite Person). Mengen pro Portion in der Basiseinheit der Zutat (g bzw. ml; Eier, Wraps, Gewürzgurken, Limette in Stück). Ein dritter Wert [zutat, menge, anzahl] heißt: nur für so viele Portionen (Freitags-Box mit gegartem Hähnchen aus der Packung, weil Sonntag gegartes Fleisch nur bis Donnerstag hält). Makros werden von make.py aus zutaten.json berechnet. Quelle: Second Brain, Ernährungsplan Aufbau-Rotation, überarbeitet 2026-11-27 (Hähnchen max. jede 2. Woche, Kartoffelsalat statt Tex-Mex, Pizza statt Schüttelpizza, keine Paprika).",
+ "_info": "Aufbau-Profil (zweite Person). Mengen pro Portion in der Basiseinheit der Zutat (g bzw. ml; Eier, Wraps, Gewürzgurken, Limette in Stück). Ein dritter Wert [zutat, menge, anzahl] heißt: nur für so viele Portionen (Freitags-Box mit gegartem Hähnchen aus der Packung, weil Sonntag gegartes Fleisch nur bis Donnerstag hält). Makros werden von make.py aus zutaten.json berechnet. Quelle: Second Brain, Ernährungsplan Aufbau-Rotation, neu gebaut 2026-12-13: 3-Wochen-Rotation nur aus Gerichten, die ihr schmecken (Pesto-Pasta-Salat, Kartoffelsalat, Kidney+Käse, Tortellini, Käsespätzle), dazu Mac and Cheese zum Testen.",
  "ui": {
   "app_name": "Prep Box",
   "storage": "mpa.",
@@ -27,66 +27,11 @@
  },
  "salat_regeln": [
   "Nudeln, Kartoffeln und Hähnchen nach dem Kochen flach ausbreiten, abkühlen lassen und innerhalb von 2 Stunden in den Kühlschrank.",
-  "Hähnchen gibt es höchstens jede zweite Woche (Woche 1 und 3, nur mittags). Am Sonntag gebratenes Hähnchen hält bis Donnerstag, die Freitags-Box bekommt gegarte Hähnchenstreifen aus der Vakuumpackung.",
+  "Hähnchen gibt es höchstens jede zweite Woche (nur Woche 1, nur mittags). Am Sonntag gebratenes Hähnchen hält bis Donnerstag, die Freitags-Box bekommt gegarte Hähnchenstreifen aus der Vakuumpackung.",
   "Schinken und Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.",
   "Knuspriges (Speck) und Dressings in ein Extra-Döschen, erst beim Essen dazu."
  ],
  "rezepte": [
-  {
-   "id": "mittag-nudelsalat",
-   "name": "Klassischer Nudelsalat mit Schinken und Ei",
-   "kurz": "Nudelsalat",
-   "typ": "salat",
-   "portionen": 5,
-   "zutaten": [
-    [
-     "nudeln",
-     150
-    ],
-    [
-     "kochschinken",
-     200
-    ],
-    [
-     "eier",
-     2
-    ],
-    [
-     "gouda",
-     30
-    ],
-    [
-     "mais",
-     80
-    ],
-    [
-     "gewuerzgurken",
-     2
-    ],
-    [
-     "fruehlingszwiebel",
-     0.2
-    ],
-    [
-     "mayo",
-     40
-    ],
-    [
-     "griech_joghurt",
-     50
-    ],
-    [
-     "gewuerze",
-     0
-    ]
-   ],
-   "hinweis": "Nudeln bissfest kochen, kalt abspülen. Eier hart kochen, Gouda und Gurken würfeln. Dressing: Mayo, Joghurt, etwas Gurkenwasser, Salz, Pfeffer. Schinken kommt erst morgens drauf: eine 200-g-Packung pro Box.",
-   "makros": {
-    "kcal": 1350,
-    "protein": 84,
-    "fett": 55
-   }
-  },
   {
    "id": "mittag-pesto",
    "name": "Pesto-Pasta-Salat mit Hähnchen und Mozzarella",
@@ -204,87 +149,30 @@
    }
   },
   {
-   "id": "mittag-caesar",
-   "name": "Chicken-Caesar mit Ofenkartoffeln",
-   "kurz": "Caesar-Kartoffeln",
+   "id": "mittag-kidney",
+   "name": "Kidney-Käse-Box mit Mais und Tortilla-Chips",
+   "kurz": "Kidney-Käse",
    "typ": "salat",
    "portionen": 5,
    "zutaten": [
     [
-     "kartoffeln",
-     550
+     "kidneybohnen",
+     250
     ],
     [
-     "oel",
-     10
+     "gouda",
+     120
     ],
     [
-     "haehnchen",
-     200,
-     4
+     "mais",
+     140
     ],
     [
-     "haehnchen_gegart",
-     150,
-     1
+     "tortilla_chips",
+     75
     ],
     [
-     "eier",
-     2
-    ],
-    [
-     "parmesan",
-     40
-    ],
-    [
-     "speck",
-     30
-    ],
-    [
-     "roemersalat",
-     100
-    ],
-    [
-     "cocktailtomaten",
-     100
-    ],
-    [
-     "caesar_dressing",
-     45
-    ],
-    [
-     "gewuerze",
-     0
-    ]
-   ],
-   "hinweis": "Kartoffeln würfeln, mit Öl, Salz und Paprikapulver 30 min bei 220 °C rösten. Hähnchen braten, Speck knusprig auslassen. Eier hart kochen. Römersalat ganz lassen und erst morgens schneiden, Dressing separat.",
-   "makros": {
-    "kcal": 1340,
-    "protein": 94,
-    "fett": 61
-   }
-  },
-  {
-   "id": "abend-pizza",
-   "name": "Pizza Salami mit Mozzarella",
-   "kurz": "Pizza",
-   "typ": "abend",
-   "portionen": 5,
-   "zutaten": [
-    [
-     "pizzateig",
-     200
-    ],
-    [
-     "passierte_tomaten",
-     80
-    ],
-    [
-     "mozzarella",
-     125
-    ],
-    [
-     "salami",
+     "salsa",
      60
     ],
     [
@@ -292,11 +180,11 @@
      0
     ]
    ],
-   "hinweis": "Halbe Rolle Pizzateig (200 g) aufs Blech, Tomatensauce mit Salz und Oregano drauf, Salami und zerrupfter Mozzarella. 220 °C, ca. 12–15 min. Rest-Teig in der Folie zurück in den Kühlschrank, hält ungeöffnet bis zum Datum, angebrochen 2 Tage.",
+   "hinweis": "Kidneybohnen und Käse, so wie sie es mag. Jeden Morgen 1 Dose Kidneybohnen öffnen, abspülen, in die Box. Gouda-Würfel (Sonntag geschnitten) und Mais dazu, eine offene Mais-Dose hält im Kühlschrank 2 Tage. Chips und Salsa in ein Extra-Döschen, damit die Chips knusprig bleiben. Ohne Chips und Salsa fehlen ca. 390 kcal.",
    "makros": {
-    "kcal": 1100,
-    "protein": 52,
-    "fett": 53
+    "kcal": 1200,
+    "protein": 58,
+    "fett": 55
    }
   },
   {
@@ -312,7 +200,7 @@
     ],
     [
      "kochschinken",
-     100
+     150
     ],
     [
      "cocktailtomaten",
@@ -333,9 +221,9 @@
    ],
    "hinweis": "Schinken anbraten, Tomaten halbieren und kurz mitbraten. Sahne und einen Schuss Wasser dazu, Tortellini direkt darin 4–5 min garen. Parmesan drüber.",
    "makros": {
-    "kcal": 1060,
-    "protein": 56,
-    "fett": 41
+    "kcal": 1120,
+    "protein": 65,
+    "fett": 42
    }
   },
   {
@@ -378,42 +266,38 @@
    }
   },
   {
-   "id": "abend-carbonara",
-   "name": "Spaghetti Carbonara mit Schinken",
-   "kurz": "Carbonara",
+   "id": "abend-maccheese",
+   "name": "Mac and Cheese mit Schinken",
+   "kurz": "Mac and Cheese",
    "typ": "abend",
    "portionen": 5,
    "zutaten": [
     [
      "nudeln",
-     160
-    ],
-    [
-     "eier",
-     2
-    ],
-    [
-     "parmesan",
-     30
+     180
     ],
     [
      "kochschinken",
-     125
+     150
     ],
     [
-     "speck",
-     30
+     "cheddar",
+     70
+    ],
+    [
+     "kochsahne",
+     80
     ],
     [
      "gewuerze",
      0
     ]
    ],
-   "hinweis": "Ein Topf, eine Pfanne, ca. 15 min: Spaghetti kochen. Speck und Schinken in der Pfanne anbraten. 2 Eier mit dem geriebenen Parmesan und Pfeffer verquirlen. Nudeln abgießen (eine Tasse Nudelwasser aufheben), in die Pfanne, Herd aus, Ei-Käse-Mischung unterrühren, mit etwas Nudelwasser cremig machen.",
+   "hinweis": "Neu, erst testen. Ein Topf, ca. 15 min: Nudeln (Makkaroni oder Hörnchen) kochen, abgießen. Im selben Topf Schinken kurz anbraten, Kochsahne und einen Schuss Nudelwasser dazu, Cheddar einrühren, bis er geschmolzen ist. Nudeln untermischen, mit Pfeffer und Paprikapulver abschmecken.",
    "makros": {
-    "kcal": 1080,
-    "protein": 72,
-    "fett": 35
+    "kcal": 1220,
+    "protein": 70,
+    "fett": 43
    }
   }
  ],
@@ -421,7 +305,7 @@
   {
    "woche": 1,
    "salat": "mittag-pesto",
-   "abend": "abend-tortellini",
+   "abend": "abend-kaesespaetzle",
    "prep_minuten": 40,
    "prep": [
     "750 g Fusilli bissfest kochen, abgießen und warm mit dem Pesto mischen.",
@@ -433,34 +317,8 @@
   },
   {
    "woche": 2,
-   "salat": "mittag-nudelsalat",
-   "abend": "abend-pizza",
-   "prep_minuten": 35,
-   "prep": [
-    "750 g Nudeln bissfest kochen, kalt abspülen. 10 Eier hart kochen.",
-    "Dressing anrühren: Mayo, griechischer Joghurt, etwas Gurkenwasser, Salz, Pfeffer.",
-    "Gouda und Gewürzgurken würfeln, Frühlingszwiebeln in Ringe, Mais abtropfen.",
-    "Alles mischen und auf 5 Boxen verteilen, je 2 Eier dazu.",
-    "Schinken bleibt in den 5 Packungen. Jeden Morgen eine Packung öffnen und über die Box geben, so hält alles bis Freitag."
-   ]
-  },
-  {
-   "woche": 3,
-   "salat": "mittag-caesar",
-   "abend": "abend-kaesespaetzle",
-   "prep_minuten": 50,
-   "prep": [
-    "2,75 kg Kartoffeln würfeln, mit Öl, Salz und Paprikapulver 30 min bei 220 °C rösten. 10 Eier hart kochen.",
-    "800 g Hähnchen braten, Speck knusprig auslassen, alles flach abkühlen lassen.",
-    "Parmesan hobeln, Cocktailtomaten halbieren. Römersalat ganz lassen.",
-    "Kartoffeln, Tomaten, Eier und Parmesan auf 5 Boxen verteilen, Hähnchen nur in 4 Boxen (Mo–Do). Speck und Dressing in Extra-Döschen.",
-    "Morgens: Salat schneiden und dazu. Freitag: gegarte Hähnchenstreifen aus der Packung."
-   ]
-  },
-  {
-   "woche": 4,
    "salat": "mittag-kartoffelsalat",
-   "abend": "abend-carbonara",
+   "abend": "abend-tortellini",
    "prep_minuten": 50,
    "prep": [
     "2,75 kg Kartoffeln mit Schale ca. 20–25 min kochen. Parallel 15 Eier hart kochen.",
@@ -468,6 +326,17 @@
     "Kartoffeln pellen, warm in Scheiben schneiden, Dressing drüber, 30 min ziehen lassen.",
     "Gewürzgurken würfeln, Frühlingszwiebeln in Ringe, unterheben. Abschmecken.",
     "Auf 5 Boxen verteilen, je 3 Eier dazu. Würstchen bleiben in der Packung, jeden Morgen 4 Stück mitnehmen."
+   ]
+  },
+  {
+   "woche": 3,
+   "salat": "mittag-kidney",
+   "abend": "abend-maccheese",
+   "prep_minuten": 10,
+   "prep": [
+    "600 g Gouda würfeln und auf 5 Döschen verteilen (je 120 g).",
+    "Chips und Salsa portionsweise in 5 kleine Döschen oder Beutel (je 75 g Chips, 60 g Salsa).",
+    "Morgens: 1 Dose Kidneybohnen öffnen und abspülen, mit Gouda und Mais in die Box. Mais-Dosen: Mo, Mi und Fr eine neue öffnen."
    ]
   }
  ]

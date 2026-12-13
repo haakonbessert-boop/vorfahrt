@@ -24,23 +24,24 @@ def einkauf(rs):
 z = R["ziele"]; L = []; A = L.append
 A(f"""---
 tags: [ernaehrung, mealprep, aufbau, typ/plan]
-dauer: 4 Wochen, rotierend
+dauer: 3 Wochen, rotierend
 kcal_tag: {z['kcal_min']}-{z['kcal_max']}
 protein_tag: {z['protein_tag']}+
 app: https://haakonbessert-boop.github.io/vorfahrt/
-aktualisiert: 2026-11-27
+aktualisiert: 2026-12-13
 ---
 
-# 4-Wochen-Plan Aufbau: Mittags-Box und schnelles Abendessen
+# 3-Wochen-Plan Aufbau: Mittags-Box und schnelles Abendessen
 
-**Prinzip:** Das Grundgerüst ist jeden Tag gleich, das Essen wechselt jede Woche. Innerhalb einer Woche gibt es mittags dieselbe Box und abends dasselbe Abendessen, damit eine Koch-Session pro Woche reicht. Woche 5 fängt wieder bei Woche 1 an.
+**Prinzip:** Das Grundgerüst ist jeden Tag gleich, das Essen wechselt jede Woche. Innerhalb einer Woche gibt es mittags dieselbe Box und abends dasselbe Abendessen, damit eine Koch-Session pro Woche reicht. Woche 4 fängt wieder bei Woche 1 an. Der Plan besteht nur aus Gerichten, die ihr schmecken, plus ein neues zum Testen (Mac and Cheese).
 
 **Zwei Mahlzeiten, kein Frühstück, kein Snack.** Alle Kalorien und das ganze Protein kommen aus Mittag und Abendessen. Darum sind beide Portionen bewusst groß, mittags die Hauptmahlzeit.
 
-**Ihre Regeln (Stand 27.11.):**
-- Hähnchen höchstens jede zweite Woche (Woche 1 und 3, nur mittags). Sonst Schinken, Würstchen, Salami, Ei, Käse.
-- Nicht nur Nudeln: 2 Wochen Nudeln, 2 Wochen Kartoffeln.
-- Lieblinge: Tortellini-Pfanne (All-Time-Favorite) und Pesto-Pasta-Salat.
+**Ihre Regeln (Stand 13.12.):**
+- Hähnchen höchstens jede zweite Woche (nur Woche 1, nur mittags). Sonst Schinken, Würstchen, Ei, Käse.
+- Nicht nur Nudeln: mittags je eine Woche Nudeln, Kartoffeln und Bohnen.
+- Lieblinge: Tortellini-Pfanne (All-Time-Favorite), Pesto-Pasta-Salat, Kartoffelsalat, Kidneybohnen mit Käse, Käsespätzle (abends).
+- Was ihr nicht geschmeckt hat und rausfliegt: Nudelsalat, Pizza, Chicken-Caesar, Carbonara.
 - Mag sie nicht: Paprika (als Gemüse, Paprikapulver ist ok), Fisch, Reis, Brot, Bulgur, Brokkoli, Spinat, Erbsen, Curry, Teriyaki, Erdnuss, Shakshuka, Halloumi aus der Pfanne, Magerquark. Gnocchi gerade nicht, Feta nur sparsam.
 
 Die App **Prep Box** zeigt dieselben Daten mit Einkaufsliste zum Abhaken: https://haakonbessert-boop.github.io/vorfahrt/
@@ -48,14 +49,14 @@ Die App **Prep Box** zeigt dieselben Daten mit Einkaufsliste zum Abhaken: https:
 ## Wochenrhythmus
 
 - **Samstag:** Einkauf für die ganze Woche (Mo–Fr).
-- **Sonntag:** einmal kochen, 5 Mittags-Boxen für Mo–Fr (ca. 35–50 min).
+- **Sonntag:** einmal kochen, 5 Mittags-Boxen für Mo–Fr (ca. 10–50 min).
 - **Montag bis Freitag:** mittags die Box kalt aus dem Kühlschrank, abends das Abendessen der Woche frisch in max. 15–20 min, alles unter einer halben Stunde (Pfanne oder Ofen, keine Mikrowelle).
 - **Wochenende:** nicht Teil des Plans.
 
 **Kein Tiefkühler.** Darum gilt:
 - Am Sonntag gebratenes Hähnchen hält im Kühlschrank bis Donnerstag (Tag 4), das ist die Obergrenze. Die **Freitags-Box** bekommt gegarte Hähnchenstreifen aus der Vakuumpackung, erst Freitagmorgen öffnen.
 - Schinken und Würstchen bleiben bis zum Morgen in der Packung und kommen erst dann in die Box.
-- Rohes Fleisch hält ohne Tiefkühler nur 1–2 Tage. Die Abendessen nutzen darum nur Zutaten, die ungeöffnet bis Freitag halten: Kochschinken, Salami, gegarte Hähnchenstreifen, Käse, Eier, Kühlregal-Teig und -Teigwaren, Dosen.
+- Rohes Fleisch hält ohne Tiefkühler nur 1–2 Tage. Die Abendessen nutzen darum nur Zutaten, die ungeöffnet bis Freitag halten: Kochschinken, gegarte Hähnchenstreifen, Käse, Eier, Kühlregal-Teig und -Teigwaren, Dosen.
 
 ## Der Tag (Mo–Fr)
 """)
@@ -103,12 +104,13 @@ for w in R["rotation"]:
     A(f"Aus dem Vorrat: {', '.join(vor)}.\n\n---\n")
 A("""## Vorrat (einmal kaufen, hält mehrere Wochen)
 - Öl, Essig, Senf, Gemüsebrühe, Salz, Pfeffer, Paprikapulver, Oregano
-- Reste, die von Woche zu Woche bleiben dürfen: Nudeln, Kartoffeln (dunkel lagern), Parmesan, Pinienkerne, Mayo, Gewürzgurken, Röstzwiebeln, Eier
+- Reste, die von Woche zu Woche bleiben dürfen: Nudeln, Kartoffeln (dunkel lagern), Parmesan, Pinienkerne, Gewürzgurken, Röstzwiebeln, Eier, Cheddar
 
 ## Checkliste
 - [ ] Samstag: Einkauf nach der Liste der Woche
-- [ ] Sonntag: 5 Boxen fertig (in Hähnchen-Wochen 4 mit Hähnchen, Freitags-Box ohne)
-- [ ] Morgens: Schinken, Würstchen oder in Hähnchen-Wochen freitags die Hähnchenstreifen aus der Packung dazu
+- [ ] Sonntag: 5 Boxen fertig (Woche 1: 4 mit Hähnchen, Freitags-Box ohne; Woche 3: nur Käse-Döschen)
+- [ ] Morgens: Würstchen (Woche 2), Kidney-Dose (Woche 3) oder freitags in Woche 1 die Hähnchenstreifen aus der Packung dazu
+- [ ] Nach Woche 3: Hat Mac and Cheese geschmeckt? Sonst ersetzen.
 - [ ] Nach 2 Wochen: Gewichtsdurchschnitt prüfen und Werte mit der Tracking-App abgleichen
 
 Siehe auch: [[Meal-Prep-App]]
